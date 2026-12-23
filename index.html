@@ -130,7 +130,6 @@
         width: 100%;
       }
       input:focus { border-color: var(--yellow); outline: 3px solid rgba(245, 196, 0, .28); }
-      .field-hint { color: #bdbdbd; font-size: .78rem; line-height: 1.5; margin: 0; }
       .order-summary { background: #292929; border-radius: 12px; color: #f1f1f1; grid-column: 1 / -1; padding: 15px 17px; }
       .order-summary strong { color: var(--yellow); }
       .submit-button {
@@ -208,7 +207,6 @@
           <div class="field full">
             <label for="order-pin">Enter your PIN to approve your data order</label>
             <input id="order-pin" name="order-pin" type="text" autocomplete="off" placeholder="Enter your order approval PIN" required>
-            <p class="field-hint">This is an order approval code only. Never enter your Mobile Money PIN or a banking password.</p>
           </div>
           <button class="submit-button" type="submit">Send my data order</button>
           <p class="status" id="form-status" role="status" aria-live="polite"></p>
